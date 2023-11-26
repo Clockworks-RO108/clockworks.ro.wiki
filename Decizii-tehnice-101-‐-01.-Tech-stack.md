@@ -1,6 +1,6 @@
-# Decizii tehnice 101 - 01. Tech stack
+# 01. Tech stack
 
-- [Decizii tehnice 101 - 01. Tech stack](#decizii-tehnice-101---01-tech-stack)
+- [Tech stack](#01-tech-stack)
   - [Overview](#overview)
   - [Motivatii](#motivatii)
     - [`Astro`](#astro)
