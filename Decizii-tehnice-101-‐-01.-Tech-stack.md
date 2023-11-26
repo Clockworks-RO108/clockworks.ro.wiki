@@ -1,13 +1,10 @@
-# 01. Tech stack
-
-- [Tech stack](#01-tech-stack)
-  - [Overview](#overview)
-  - [Motivatii](#motivatii)
-    - [`Astro`](#astro)
-    - [`React`](#react)
-    - [`Tailwind CSS`](#tailwind-css)
-    - [`Typescript`](#typescript)
-    - [`Shadcn UI`](#shadcn-ui)
+- [Overview](#overview)
+- [Motivatii](#motivatii)
+  - [`Astro`](#astro)
+  - [`React`](#react)
+  - [`Tailwind CSS`](#tailwind-css)
+  - [`Typescript`](#typescript)
+  - [`Shadcn UI`](#shadcn-ui)
 
 ## Overview
 
