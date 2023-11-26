@@ -15,7 +15,7 @@ Website-ul echipei noastre de robotică își propune să servească drept centr
 - Facilitarea comunicării și colaborării între membrii echipei.
 
 ## Secțiuni de Documentație
-1. [Începând](link/catre/începând)
+1. [Tech stack](https://github.com/Clockworks-RO108/clockworks.ro/wiki/01.-Tech-stack)
 2. [Structura Website-ului](link/catre/structura/website-ului)
 3. [Ghiduri de Design](link/catre/ghiduri/de/design)
 4. [Flux de Lucru în Dezvoltare](link/catre/flux/de/lucru/dezvoltare)
