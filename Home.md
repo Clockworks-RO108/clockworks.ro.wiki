@@ -16,10 +16,9 @@ Website-ul echipei noastre de robotică își propune să servească drept centr
 
 ## Secțiuni de Documentație
 1. [Tech stack](https://github.com/Clockworks-RO108/clockworks.ro/wiki/01.-Tech-stack)
-2. [Structura Website-ului](link/catre/structura/website-ului)
-3. [Ghiduri de Design](link/catre/ghiduri/de/design)
-4. [Flux de Lucru în Dezvoltare](link/catre/flux/de/lucru/dezvoltare)
-5. [Proceduri de Testare](link/catre/proceduri/de/testare)
+2. [Structura proiectului](https://github.com/Clockworks-RO108/clockworks.ro/wiki/02.-Structura-proiectului)
+3. [Traduceri](https://github.com/Clockworks-RO108/clockworks.ro/wiki/03.-Traduceri)
+4. [Stocarea continutului](https://github.com/Clockworks-RO108/clockworks.ro/wiki/04.-Stocarea-continutului)
 
 ## Feedback și Sugestii
 Apreciem foarte mult feedback-ul vostru! Vă rugăm să împărtășiți orice sugestii, idei sau probleme [prin trimiterea unei probleme (issue)](link/catre/urmăritorul/de/probleme) sau contactând liderii proiectului.
