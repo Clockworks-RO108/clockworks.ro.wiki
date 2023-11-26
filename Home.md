@@ -21,8 +21,8 @@ Website-ul echipei noastre de robotică își propune să servească drept centr
 4. [Stocarea continutului](https://github.com/Clockworks-RO108/clockworks.ro/wiki/04.-Stocarea-continutului)
 
 ## Feedback și Sugestii
-Apreciem foarte mult feedback-ul vostru! Vă rugăm să împărtășiți orice sugestii, idei sau probleme [prin trimiterea unei probleme (issue)](link/catre/urmăritorul/de/probleme) sau contactând liderii proiectului.
+Apreciem foarte mult feedback-ul vostru! Vă rugăm să împărtășiți orice sugestii, idei sau probleme [prin trimiterea unei probleme (issue)](https://github.com/Clockworks-RO108/clockworks.ro/issues/new?assignees=&labels=&projects=&template=feature_request.md&title=) sau contactând liderii proiectului.
 
 Vă mulțumim că faceți parte din proiectul de website al echipei noastre de robotică!
 
-Spor la codat! 🤖✨
+Happy coding! 🤖✨
